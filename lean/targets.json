@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-182947-7E58-IsolationOfRecordPrimeGapsBeyondThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7",
+      "source": {
+        "revision": "9feccf66ee607445fc768dc4009cb01c8ecda746",
+        "path": "README.md",
+        "sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
+        "authors": [
+          "Đào Thanh Oai"
+        ],
+        "locator": "MathOverflow 509519, revision 1, Question paragraph, second sentence",
+        "prior_credit": "Đào Thanh Oai asked this on MathOverflow. Gerry Myerson linked the record table and Wojowu commented on the heuristic. The indexing agrees with the Open Math Agents statement by @KIRKR101. The bounded results credited there to @apullin and proverW46 cover different finite ranges."
+      },
+      "reading": {
+        "en": {
+          "statement": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?",
+          "title": "Can two adjacent prime gaps both set records beyond three?",
+          "value": "The question concerns two successive strict records at adjacent prime indices. Neither the observed record table nor a bound on the size of a single gap decides the general case."
+        },
+        "zh": {
+          "statement": "将素数按递增顺序记为 $p_0=2,p_1=3,\\ldots$，令 $g_i=p_{i+1}-p_i$。若对所有 $0\\le j<i$ 都有 $g_i>g_j$，就称第 $i$ 个间隔刷新纪录。是否对每个满足 $p_i>3$ 的下标 $i\\ge0$，第 $i$ 和第 $i+1$ 个间隔都不可能同时刷新纪录？",
+          "title": "从大于三的素数出发，接下来的两个素数间隔能否连续刷新纪录？",
+          "value": "这个问题考察相邻下标能否连续两次严格刷新纪录。已有的有限纪录表和单个间隔的大小估计都没有确定一般情形。"
+        }
+      }
+    }
+  }
 }
