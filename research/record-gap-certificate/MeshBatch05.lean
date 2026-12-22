@@ -1,0 +1,229 @@
+import Mesh
+import Mathlib.Tactic.NormNum.Prime
+
+namespace RecordGapResearch
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 0 in
+theorem block11_mesh1 : Mesh 52 22483 25357 := by
+  have h0 : Nat.Prime 22483 := by norm_num
+  have h1 : Nat.Prime 22531 := by norm_num
+  have h2 : Nat.Prime 22573 := by norm_num
+  have h3 : Nat.Prime 22621 := by norm_num
+  have h4 : Nat.Prime 22669 := by norm_num
+  have h5 : Nat.Prime 22721 := by norm_num
+  have h6 : Nat.Prime 22769 := by norm_num
+  have h7 : Nat.Prime 22817 := by norm_num
+  have h8 : Nat.Prime 22861 := by norm_num
+  have h9 : Nat.Prime 22907 := by norm_num
+  have h10 : Nat.Prime 22943 := by norm_num
+  have h11 : Nat.Prime 22993 := by norm_num
+  have h12 : Nat.Prime 23041 := by norm_num
+  have h13 : Nat.Prime 23087 := by norm_num
+  have h14 : Nat.Prime 23131 := by norm_num
+  have h15 : Nat.Prime 23173 := by norm_num
+  have h16 : Nat.Prime 23209 := by norm_num
+  have h17 : Nat.Prime 23251 := by norm_num
+  have h18 : Nat.Prime 23297 := by norm_num
+  have h19 : Nat.Prime 23339 := by norm_num
+  have h20 : Nat.Prime 23371 := by norm_num
+  have h21 : Nat.Prime 23417 := by norm_num
+  have h22 : Nat.Prime 23459 := by norm_num
+  have h23 : Nat.Prime 23509 := by norm_num
+  have h24 : Nat.Prime 23561 := by norm_num
+  have h25 : Nat.Prime 23609 := by norm_num
+  have h26 : Nat.Prime 23633 := by norm_num
+  have h27 : Nat.Prime 23677 := by norm_num
+  have h28 : Nat.Prime 23719 := by norm_num
+  have h29 : Nat.Prime 23767 := by norm_num
+  have h30 : Nat.Prime 23819 := by norm_num
+  have h31 : Nat.Prime 23869 := by norm_num
+  have h32 : Nat.Prime 23917 := by norm_num
+  have h33 : Nat.Prime 23957 := by norm_num
+  have h34 : Nat.Prime 24007 := by norm_num
+  have h35 : Nat.Prime 24049 := by norm_num
+  have h36 : Nat.Prime 24097 := by norm_num
+  have h37 : Nat.Prime 24137 := by norm_num
+  have h38 : Nat.Prime 24181 := by norm_num
+  have h39 : Nat.Prime 24229 := by norm_num
+  have h40 : Nat.Prime 24281 := by norm_num
+  have h41 : Nat.Prime 24329 := by norm_num
+  have h42 : Nat.Prime 24379 := by norm_num
+  have h43 : Nat.Prime 24421 := by norm_num
+  have h44 : Nat.Prime 24473 := by norm_num
+  have h45 : Nat.Prime 24517 := by norm_num
+  have h46 : Nat.Prime 24551 := by norm_num
+  have h47 : Nat.Prime 24593 := by norm_num
+  have h48 : Nat.Prime 24631 := by norm_num
+  have h49 : Nat.Prime 24683 := by norm_num
+  have h50 : Nat.Prime 24733 := by norm_num
+  have h51 : Nat.Prime 24781 := by norm_num
+  have h52 : Nat.Prime 24821 := by norm_num
+  have h53 : Nat.Prime 24859 := by norm_num
+  have h54 : Nat.Prime 24907 := by norm_num
+  have h55 : Nat.Prime 24953 := by norm_num
+  have h56 : Nat.Prime 24989 := by norm_num
+  have h57 : Nat.Prime 25037 := by norm_num
+  have h58 : Nat.Prime 25087 := by norm_num
+  have h59 : Nat.Prime 25127 := by norm_num
+  have h60 : Nat.Prime 25171 := by norm_num
+  have h61 : Nat.Prime 25219 := by norm_num
+  have h62 : Nat.Prime 25261 := by norm_num
+  have h63 : Nat.Prime 25309 := by norm_num
+  have h64 : Nat.Prime 25357 := by norm_num
+  exact Mesh.step h0 h1 (by decide) (by decide) (Mesh.step h1 h2 (by decide) (by decide) (Mesh.step h2 h3 (by decide) (by decide) (Mesh.step h3 h4 (by decide) (by decide) (Mesh.step h4 h5 (by decide) (by decide) (Mesh.step h5 h6 (by decide) (by decide) (Mesh.step h6 h7 (by decide) (by decide) (Mesh.step h7 h8 (by decide) (by decide) (Mesh.step h8 h9 (by decide) (by decide) (Mesh.step h9 h10 (by decide) (by decide) (Mesh.step h10 h11 (by decide) (by decide) (Mesh.step h11 h12 (by decide) (by decide) (Mesh.step h12 h13 (by decide) (by decide) (Mesh.step h13 h14 (by decide) (by decide) (Mesh.step h14 h15 (by decide) (by decide) (Mesh.step h15 h16 (by decide) (by decide) (Mesh.step h16 h17 (by decide) (by decide) (Mesh.step h17 h18 (by decide) (by decide) (Mesh.step h18 h19 (by decide) (by decide) (Mesh.step h19 h20 (by decide) (by decide) (Mesh.step h20 h21 (by decide) (by decide) (Mesh.step h21 h22 (by decide) (by decide) (Mesh.step h22 h23 (by decide) (by decide) (Mesh.step h23 h24 (by decide) (by decide) (Mesh.step h24 h25 (by decide) (by decide) (Mesh.step h25 h26 (by decide) (by decide) (Mesh.step h26 h27 (by decide) (by decide) (Mesh.step h27 h28 (by decide) (by decide) (Mesh.step h28 h29 (by decide) (by decide) (Mesh.step h29 h30 (by decide) (by decide) (Mesh.step h30 h31 (by decide) (by decide) (Mesh.step h31 h32 (by decide) (by decide) (Mesh.step h32 h33 (by decide) (by decide) (Mesh.step h33 h34 (by decide) (by decide) (Mesh.step h34 h35 (by decide) (by decide) (Mesh.step h35 h36 (by decide) (by decide) (Mesh.step h36 h37 (by decide) (by decide) (Mesh.step h37 h38 (by decide) (by decide) (Mesh.step h38 h39 (by decide) (by decide) (Mesh.step h39 h40 (by decide) (by decide) (Mesh.step h40 h41 (by decide) (by decide) (Mesh.step h41 h42 (by decide) (by decide) (Mesh.step h42 h43 (by decide) (by decide) (Mesh.step h43 h44 (by decide) (by decide) (Mesh.step h44 h45 (by decide) (by decide) (Mesh.step h45 h46 (by decide) (by decide) (Mesh.step h46 h47 (by decide) (by decide) (Mesh.step h47 h48 (by decide) (by decide) (Mesh.step h48 h49 (by decide) (by decide) (Mesh.step h49 h50 (by decide) (by decide) (Mesh.step h50 h51 (by decide) (by decide) (Mesh.step h51 h52 (by decide) (by decide) (Mesh.step h52 h53 (by decide) (by decide) (Mesh.step h53 h54 (by decide) (by decide) (Mesh.step h54 h55 (by decide) (by decide) (Mesh.step h55 h56 (by decide) (by decide) (Mesh.step h56 h57 (by decide) (by decide) (Mesh.step h57 h58 (by decide) (by decide) (Mesh.step h58 h59 (by decide) (by decide) (Mesh.step h59 h60 (by decide) (by decide) (Mesh.step h60 h61 (by decide) (by decide) (Mesh.step h61 h62 (by decide) (by decide) (Mesh.step h62 h63 (by decide) (by decide) (Mesh.step h63 h64 (by decide) (by decide) (Mesh.point 25357 h64))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 0 in
+theorem block11_mesh2 : Mesh 52 25357 28229 := by
+  have h0 : Nat.Prime 25357 := by norm_num
+  have h1 : Nat.Prime 25409 := by norm_num
+  have h2 : Nat.Prime 25457 := by norm_num
+  have h3 : Nat.Prime 25471 := by norm_num
+  have h4 : Nat.Prime 25523 := by norm_num
+  have h5 : Nat.Prime 25561 := by norm_num
+  have h6 : Nat.Prime 25609 := by norm_num
+  have h7 : Nat.Prime 25657 := by norm_num
+  have h8 : Nat.Prime 25703 := by norm_num
+  have h9 : Nat.Prime 25747 := by norm_num
+  have h10 : Nat.Prime 25799 := by norm_num
+  have h11 : Nat.Prime 25849 := by norm_num
+  have h12 : Nat.Prime 25889 := by norm_num
+  have h13 : Nat.Prime 25939 := by norm_num
+  have h14 : Nat.Prime 25981 := by norm_num
+  have h15 : Nat.Prime 26029 := by norm_num
+  have h16 : Nat.Prime 26053 := by norm_num
+  have h17 : Nat.Prime 26099 := by norm_num
+  have h18 : Nat.Prime 26141 := by norm_num
+  have h19 : Nat.Prime 26189 := by norm_num
+  have h20 : Nat.Prime 26237 := by norm_num
+  have h21 : Nat.Prime 26267 := by norm_num
+  have h22 : Nat.Prime 26317 := by norm_num
+  have h23 : Nat.Prime 26357 := by norm_num
+  have h24 : Nat.Prime 26407 := by norm_num
+  have h25 : Nat.Prime 26459 := by norm_num
+  have h26 : Nat.Prime 26501 := by norm_num
+  have h27 : Nat.Prime 26539 := by norm_num
+  have h28 : Nat.Prime 26591 := by norm_num
+  have h29 : Nat.Prime 26641 := by norm_num
+  have h30 : Nat.Prime 26693 := by norm_num
+  have h31 : Nat.Prime 26737 := by norm_num
+  have h32 : Nat.Prime 26783 := by norm_num
+  have h33 : Nat.Prime 26833 := by norm_num
+  have h34 : Nat.Prime 26881 := by norm_num
+  have h35 : Nat.Prime 26927 := by norm_num
+  have h36 : Nat.Prime 26959 := by norm_num
+  have h37 : Nat.Prime 27011 := by norm_num
+  have h38 : Nat.Prime 27061 := by norm_num
+  have h39 : Nat.Prime 27109 := by norm_num
+  have h40 : Nat.Prime 27143 := by norm_num
+  have h41 : Nat.Prime 27191 := by norm_num
+  have h42 : Nat.Prime 27241 := by norm_num
+  have h43 : Nat.Prime 27283 := by norm_num
+  have h44 : Nat.Prime 27329 := by norm_num
+  have h45 : Nat.Prime 27367 := by norm_num
+  have h46 : Nat.Prime 27409 := by norm_num
+  have h47 : Nat.Prime 27457 := by norm_num
+  have h48 : Nat.Prime 27509 := by norm_num
+  have h49 : Nat.Prime 27551 := by norm_num
+  have h50 : Nat.Prime 27583 := by norm_num
+  have h51 : Nat.Prime 27631 := by norm_num
+  have h52 : Nat.Prime 27673 := by norm_num
+  have h53 : Nat.Prime 27701 := by norm_num
+  have h54 : Nat.Prime 27751 := by norm_num
+  have h55 : Nat.Prime 27803 := by norm_num
+  have h56 : Nat.Prime 27851 := by norm_num
+  have h57 : Nat.Prime 27901 := by norm_num
+  have h58 : Nat.Prime 27953 := by norm_num
+  have h59 : Nat.Prime 28001 := by norm_num
+  have h60 : Nat.Prime 28051 := by norm_num
+  have h61 : Nat.Prime 28099 := by norm_num
+  have h62 : Nat.Prime 28151 := by norm_num
+  have h63 : Nat.Prime 28201 := by norm_num
+  have h64 : Nat.Prime 28229 := by norm_num
+  exact Mesh.step h0 h1 (by decide) (by decide) (Mesh.step h1 h2 (by decide) (by decide) (Mesh.step h2 h3 (by decide) (by decide) (Mesh.step h3 h4 (by decide) (by decide) (Mesh.step h4 h5 (by decide) (by decide) (Mesh.step h5 h6 (by decide) (by decide) (Mesh.step h6 h7 (by decide) (by decide) (Mesh.step h7 h8 (by decide) (by decide) (Mesh.step h8 h9 (by decide) (by decide) (Mesh.step h9 h10 (by decide) (by decide) (Mesh.step h10 h11 (by decide) (by decide) (Mesh.step h11 h12 (by decide) (by decide) (Mesh.step h12 h13 (by decide) (by decide) (Mesh.step h13 h14 (by decide) (by decide) (Mesh.step h14 h15 (by decide) (by decide) (Mesh.step h15 h16 (by decide) (by decide) (Mesh.step h16 h17 (by decide) (by decide) (Mesh.step h17 h18 (by decide) (by decide) (Mesh.step h18 h19 (by decide) (by decide) (Mesh.step h19 h20 (by decide) (by decide) (Mesh.step h20 h21 (by decide) (by decide) (Mesh.step h21 h22 (by decide) (by decide) (Mesh.step h22 h23 (by decide) (by decide) (Mesh.step h23 h24 (by decide) (by decide) (Mesh.step h24 h25 (by decide) (by decide) (Mesh.step h25 h26 (by decide) (by decide) (Mesh.step h26 h27 (by decide) (by decide) (Mesh.step h27 h28 (by decide) (by decide) (Mesh.step h28 h29 (by decide) (by decide) (Mesh.step h29 h30 (by decide) (by decide) (Mesh.step h30 h31 (by decide) (by decide) (Mesh.step h31 h32 (by decide) (by decide) (Mesh.step h32 h33 (by decide) (by decide) (Mesh.step h33 h34 (by decide) (by decide) (Mesh.step h34 h35 (by decide) (by decide) (Mesh.step h35 h36 (by decide) (by decide) (Mesh.step h36 h37 (by decide) (by decide) (Mesh.step h37 h38 (by decide) (by decide) (Mesh.step h38 h39 (by decide) (by decide) (Mesh.step h39 h40 (by decide) (by decide) (Mesh.step h40 h41 (by decide) (by decide) (Mesh.step h41 h42 (by decide) (by decide) (Mesh.step h42 h43 (by decide) (by decide) (Mesh.step h43 h44 (by decide) (by decide) (Mesh.step h44 h45 (by decide) (by decide) (Mesh.step h45 h46 (by decide) (by decide) (Mesh.step h46 h47 (by decide) (by decide) (Mesh.step h47 h48 (by decide) (by decide) (Mesh.step h48 h49 (by decide) (by decide) (Mesh.step h49 h50 (by decide) (by decide) (Mesh.step h50 h51 (by decide) (by decide) (Mesh.step h51 h52 (by decide) (by decide) (Mesh.step h52 h53 (by decide) (by decide) (Mesh.step h53 h54 (by decide) (by decide) (Mesh.step h54 h55 (by decide) (by decide) (Mesh.step h55 h56 (by decide) (by decide) (Mesh.step h56 h57 (by decide) (by decide) (Mesh.step h57 h58 (by decide) (by decide) (Mesh.step h58 h59 (by decide) (by decide) (Mesh.step h59 h60 (by decide) (by decide) (Mesh.step h60 h61 (by decide) (by decide) (Mesh.step h61 h62 (by decide) (by decide) (Mesh.step h62 h63 (by decide) (by decide) (Mesh.step h63 h64 (by decide) (by decide) (Mesh.point 28229 h64))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 0 in
+theorem block11_mesh3 : Mesh 52 28229 31123 := by
+  have h0 : Nat.Prime 28229 := by norm_num
+  have h1 : Nat.Prime 28279 := by norm_num
+  have h2 : Nat.Prime 28319 := by norm_num
+  have h3 : Nat.Prime 28351 := by norm_num
+  have h4 : Nat.Prime 28403 := by norm_num
+  have h5 : Nat.Prime 28447 := by norm_num
+  have h6 : Nat.Prime 28499 := by norm_num
+  have h7 : Nat.Prime 28549 := by norm_num
+  have h8 : Nat.Prime 28597 := by norm_num
+  have h9 : Nat.Prime 28649 := by norm_num
+  have h10 : Nat.Prime 28697 := by norm_num
+  have h11 : Nat.Prime 28729 := by norm_num
+  have h12 : Nat.Prime 28771 := by norm_num
+  have h13 : Nat.Prime 28817 := by norm_num
+  have h14 : Nat.Prime 28867 := by norm_num
+  have h15 : Nat.Prime 28909 := by norm_num
+  have h16 : Nat.Prime 28961 := by norm_num
+  have h17 : Nat.Prime 29009 := by norm_num
+  have h18 : Nat.Prime 29059 := by norm_num
+  have h19 : Nat.Prime 29101 := by norm_num
+  have h20 : Nat.Prime 29153 := by norm_num
+  have h21 : Nat.Prime 29201 := by norm_num
+  have h22 : Nat.Prime 29251 := by norm_num
+  have h23 : Nat.Prime 29303 := by norm_num
+  have h24 : Nat.Prime 29347 := by norm_num
+  have h25 : Nat.Prime 29399 := by norm_num
+  have h26 : Nat.Prime 29443 := by norm_num
+  have h27 : Nat.Prime 29483 := by norm_num
+  have h28 : Nat.Prime 29531 := by norm_num
+  have h29 : Nat.Prime 29581 := by norm_num
+  have h30 : Nat.Prime 29633 := by norm_num
+  have h31 : Nat.Prime 29683 := by norm_num
+  have h32 : Nat.Prime 29723 := by norm_num
+  have h33 : Nat.Prime 29761 := by norm_num
+  have h34 : Nat.Prime 29803 := by norm_num
+  have h35 : Nat.Prime 29851 := by norm_num
+  have h36 : Nat.Prime 29881 := by norm_num
+  have h37 : Nat.Prime 29927 := by norm_num
+  have h38 : Nat.Prime 29959 := by norm_num
+  have h39 : Nat.Prime 30011 := by norm_num
+  have h40 : Nat.Prime 30059 := by norm_num
+  have h41 : Nat.Prime 30109 := by norm_num
+  have h42 : Nat.Prime 30161 := by norm_num
+  have h43 : Nat.Prime 30211 := by norm_num
+  have h44 : Nat.Prime 30259 := by norm_num
+  have h45 : Nat.Prime 30307 := by norm_num
+  have h46 : Nat.Prime 30347 := by norm_num
+  have h47 : Nat.Prime 30391 := by norm_num
+  have h48 : Nat.Prime 30431 := by norm_num
+  have h49 : Nat.Prime 30469 := by norm_num
+  have h50 : Nat.Prime 30517 := by norm_num
+  have h51 : Nat.Prime 30559 := by norm_num
+  have h52 : Nat.Prime 30593 := by norm_num
+  have h53 : Nat.Prime 30643 := by norm_num
+  have h54 : Nat.Prime 30689 := by norm_num
+  have h55 : Nat.Prime 30727 := by norm_num
+  have h56 : Nat.Prime 30773 := by norm_num
+  have h57 : Nat.Prime 30817 := by norm_num
+  have h58 : Nat.Prime 30869 := by norm_num
+  have h59 : Nat.Prime 30911 := by norm_num
+  have h60 : Nat.Prime 30949 := by norm_num
+  have h61 : Nat.Prime 30983 := by norm_num
+  have h62 : Nat.Prime 31033 := by norm_num
+  have h63 : Nat.Prime 31081 := by norm_num
+  have h64 : Nat.Prime 31123 := by norm_num
+  exact Mesh.step h0 h1 (by decide) (by decide) (Mesh.step h1 h2 (by decide) (by decide) (Mesh.step h2 h3 (by decide) (by decide) (Mesh.step h3 h4 (by decide) (by decide) (Mesh.step h4 h5 (by decide) (by decide) (Mesh.step h5 h6 (by decide) (by decide) (Mesh.step h6 h7 (by decide) (by decide) (Mesh.step h7 h8 (by decide) (by decide) (Mesh.step h8 h9 (by decide) (by decide) (Mesh.step h9 h10 (by decide) (by decide) (Mesh.step h10 h11 (by decide) (by decide) (Mesh.step h11 h12 (by decide) (by decide) (Mesh.step h12 h13 (by decide) (by decide) (Mesh.step h13 h14 (by decide) (by decide) (Mesh.step h14 h15 (by decide) (by decide) (Mesh.step h15 h16 (by decide) (by decide) (Mesh.step h16 h17 (by decide) (by decide) (Mesh.step h17 h18 (by decide) (by decide) (Mesh.step h18 h19 (by decide) (by decide) (Mesh.step h19 h20 (by decide) (by decide) (Mesh.step h20 h21 (by decide) (by decide) (Mesh.step h21 h22 (by decide) (by decide) (Mesh.step h22 h23 (by decide) (by decide) (Mesh.step h23 h24 (by decide) (by decide) (Mesh.step h24 h25 (by decide) (by decide) (Mesh.step h25 h26 (by decide) (by decide) (Mesh.step h26 h27 (by decide) (by decide) (Mesh.step h27 h28 (by decide) (by decide) (Mesh.step h28 h29 (by decide) (by decide) (Mesh.step h29 h30 (by decide) (by decide) (Mesh.step h30 h31 (by decide) (by decide) (Mesh.step h31 h32 (by decide) (by decide) (Mesh.step h32 h33 (by decide) (by decide) (Mesh.step h33 h34 (by decide) (by decide) (Mesh.step h34 h35 (by decide) (by decide) (Mesh.step h35 h36 (by decide) (by decide) (Mesh.step h36 h37 (by decide) (by decide) (Mesh.step h37 h38 (by decide) (by decide) (Mesh.step h38 h39 (by decide) (by decide) (Mesh.step h39 h40 (by decide) (by decide) (Mesh.step h40 h41 (by decide) (by decide) (Mesh.step h41 h42 (by decide) (by decide) (Mesh.step h42 h43 (by decide) (by decide) (Mesh.step h43 h44 (by decide) (by decide) (Mesh.step h44 h45 (by decide) (by decide) (Mesh.step h45 h46 (by decide) (by decide) (Mesh.step h46 h47 (by decide) (by decide) (Mesh.step h47 h48 (by decide) (by decide) (Mesh.step h48 h49 (by decide) (by decide) (Mesh.step h49 h50 (by decide) (by decide) (Mesh.step h50 h51 (by decide) (by decide) (Mesh.step h51 h52 (by decide) (by decide) (Mesh.step h52 h53 (by decide) (by decide) (Mesh.step h53 h54 (by decide) (by decide) (Mesh.step h54 h55 (by decide) (by decide) (Mesh.step h55 h56 (by decide) (by decide) (Mesh.step h56 h57 (by decide) (by decide) (Mesh.step h57 h58 (by decide) (by decide) (Mesh.step h58 h59 (by decide) (by decide) (Mesh.step h59 h60 (by decide) (by decide) (Mesh.step h60 h61 (by decide) (by decide) (Mesh.step h61 h62 (by decide) (by decide) (Mesh.step h62 h63 (by decide) (by decide) (Mesh.step h63 h64 (by decide) (by decide) (Mesh.point 31123 h64))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 0 in
+theorem block11_mesh4 : Mesh 52 31123 31397 := by
+  have h0 : Nat.Prime 31123 := by norm_num
+  have h1 : Nat.Prime 31159 := by norm_num
+  have h2 : Nat.Prime 31193 := by norm_num
+  have h3 : Nat.Prime 31237 := by norm_num
+  have h4 : Nat.Prime 31277 := by norm_num
+  have h5 : Nat.Prime 31327 := by norm_num
+  have h6 : Nat.Prime 31379 := by norm_num
+  have h7 : Nat.Prime 31397 := by norm_num
+  exact Mesh.step h0 h1 (by decide) (by decide) (Mesh.step h1 h2 (by decide) (by decide) (Mesh.step h2 h3 (by decide) (by decide) (Mesh.step h3 h4 (by decide) (by decide) (Mesh.step h4 h5 (by decide) (by decide) (Mesh.step h5 h6 (by decide) (by decide) (Mesh.step h6 h7 (by decide) (by decide) (Mesh.point 31397 h7)))))))
+
+end RecordGapResearch
