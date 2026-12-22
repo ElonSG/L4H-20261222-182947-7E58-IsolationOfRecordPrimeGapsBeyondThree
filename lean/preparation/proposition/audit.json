@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index zero the subtraction is three minus two, giving one.",
+      "clause": "primes",
+      "conclusion": "The successor prime minus the current prime is exactly the forward gap.",
+      "definitions": "Nat.nth Nat.Prime specializes selection to the ordered set of primes.",
+      "dependencies": "The prime-counting import supplies the enumeration used in both subtractions.",
+      "hypotheses": "Infinitude supplies a succeeding prime at every finite index.",
+      "nonvacuity": "The gap starting at five has endpoints five and seven, giving two.",
+      "quantifiers": "The gap is defined for every natural index of the increasing sequence.",
+      "scope_and_credit": "The definition renders the source's words maximal prime gaps in the ordinary sequence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first record is vacuous and the gap at five ties the gap at three.",
+      "clause": "record",
+      "conclusion": "The record predicate holds precisely when the current gap beats the previous maximum.",
+      "definitions": "The comparison is strict in the forward gaps, which excludes all ties.",
+      "dependencies": "The predicate uses only consecutivePrimeGap and natural-number strict comparison.",
+      "hypotheses": "There is no requirement that earlier indices themselves be record indices.",
+      "nonvacuity": "The gap at seven is four, exceeding the earlier gaps one, two and two.",
+      "quantifiers": "Each index is compared with every smaller natural index through a bounded binder.",
+      "scope_and_credit": "The revision calls these record-breaking gaps, which matches the strict convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both index zero and index one are in the binder and fail the cutoff.",
+      "clause": "range",
+      "conclusion": "The target makes an isolation assertion at every index passing the guard.",
+      "definitions": "A natural index names one starting prime in the increasing enumeration.",
+      "dependencies": "This clause uses the same zero-based prime enumeration as the gap definition.",
+      "hypotheses": "The numerical cutoff on that prime is a separate guard after quantification.",
+      "nonvacuity": "Index two is included and passes the cutoff because its starting prime is five.",
+      "quantifiers": "The outer binder covers all natural prime indices without an upper limit.",
+      "scope_and_credit": "The second sentence asks for all primes above three, beyond the 84-row observation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The adjacent records starting at two and three fall outside the target.",
+      "clause": "start",
+      "conclusion": "Only when the first starting prime passes the cutoff does the isolation conclusion apply.",
+      "definitions": "Nat.nth Nat.Prime i is the smaller endpoint of the first of the two gaps.",
+      "dependencies": "The same index i is used here and in the left conjunct of the record pair.",
+      "hypotheses": "The condition is strict, so a starting prime equal to three is excluded.",
+      "nonvacuity": "A gap starting at five passes the condition even though that gap is a tie.",
+      "quantifiers": "The greater-than-three test applies separately to each quantified index.",
+      "scope_and_credit": "The frozen second sentence explicitly writes p greater than three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A gap between two record rows can include ordinary primes, so table neighbors need a separate test.",
+      "clause": "consecutive",
+      "conclusion": "The conjunction expresses two record events at adjacent prime indices.",
+      "definitions": "The pair uses i and i plus one in the full prime sequence.",
+      "dependencies": "The two gaps share the prime at index i plus one as their common endpoint.",
+      "hypotheses": "Both gaps must satisfy the record predicate independently before the conjunction holds.",
+      "nonvacuity": "Indices zero and one exhibit the pattern that is excluded by the later cutoff.",
+      "quantifiers": "The same arbitrary natural index i determines both indices in the pair.",
+      "scope_and_credit": "The indexing matches the source phrase consecutive records and the pinned statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "It allows a record followed by a tie, as occurs starting at prime three.",
+      "clause": "isolation",
+      "conclusion": "The proposition prohibits both gaps from breaking records at the same adjacent pair.",
+      "definitions": "Negation applies to the whole conjunction of the two record predicates.",
+      "dependencies": "The conclusion depends on the previously defined record predicate at two successive indices.",
+      "hypotheses": "The antecedent fixes only the starting-prime cutoff and introduces no finite bound.",
+      "nonvacuity": "At prime five the guard holds and the tie at the first gap makes the pair false.",
+      "quantifiers": "The negated pair lies within the universal quantifier and after the cutoff guard.",
+      "scope_and_credit": "The second sentence asks whether record-breaking gaps are strictly isolated.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6fa18fc4d1e065c061ef2cc35d9531b8a91b8c68409a67735fb3ca1ffe5d4ef9",
+  "repository": "lean4human/L4H-20261222-182947-7E58-IsolationOfRecordPrimeGapsBeyondThree",
+  "reviewer_operation": "site-review-eFHyNbX2k2HsUawuzZPcwQNXLFg1KP04QBrZtL6A9vU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first revision distinguishes a finite observation over 84 records from a question for all starting primes above three. The proposed target covers exactly that second sentence. Its natural index, strict comparison against every earlier gap, position of the greater-than-three guard and negated pair of adjacent indices reproduce all of its mathematical conditions.",
+  "source_digest": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
+  "target_id": "proposition"
+}
