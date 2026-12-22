@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7",
-      "source": {
-        "revision": "9feccf66ee607445fc768dc4009cb01c8ecda746",
-        "path": "README.md",
-        "sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
-        "authors": [
-          "Đào Thanh Oai"
-        ],
-        "locator": "MathOverflow 509519, revision 1, Question paragraph, second sentence",
-        "prior_credit": "Đào Thanh Oai asked this on MathOverflow. Gerry Myerson linked the record table and Wojowu commented on the heuristic. The indexing agrees with the Open Math Agents statement by @KIRKR101. The bounded results credited there to @apullin and proverW46 cover different finite ranges."
-      },
       "reading": {
         "en": {
           "statement": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?",
@@ -35,7 +23,43 @@
           "title": "从大于三的素数出发，接下来的两个素数间隔能否连续刷新纪录？",
           "value": "这个问题考察相邻下标能否连续两次严格刷新纪录。已有的有限纪录表和单个间隔的大小估计都没有确定一般情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first two starting primes are excluded by the cutoff. The gap starting at five ties the preceding one. All later starting primes, including primes beyond the published table, remain in scope.",
+        "correspondence": {
+          "conclusion": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?",
+          "correspondence": "Nat.nth lists primes in increasing order starting at index zero. The difference between the next prime and the current one is the gap. Strict comparison with every earlier gap excludes ties. The negated conjunction tests the current and next indices, not two adjacent entries in a list of records.",
+          "definitions": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+          "hypotheses": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+          "reviewer": "site-review-eFHyNbX2k2HsUawuzZPcwQNXLFg1KP04QBrZtL6A9vU",
+          "scope": "The first two starting primes are excluded by the cutoff. The gap starting at five ties the preceding one. All later starting primes, including primes beyond the published table, remain in scope.",
+          "source_statement": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?"
+        },
+        "dependencies": "Natural numbers, primality and increasing enumeration of the primes.",
+        "domains": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+        "evidence": {
+          "audit_sha256": "cc717c7e5e23be7218be3bf18cb088b04bacaf1d42cfc28aa585ef1a75a4c1ce",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6fa18fc4d1e065c061ef2cc35d9531b8a91b8c68409a67735fb3ca1ffe5d4ef9"
+        },
+        "nonvacuity": "The gap starting at seven lies in the specified domain and sets a record.",
+        "preparer": "site-publication-9feccf66ee607445fc768dc4009cb01c8ecda746",
+        "reviewer": "site-review-eFHyNbX2k2HsUawuzZPcwQNXLFg1KP04QBrZtL6A9vU",
+        "source_sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
+        "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7"
+      },
+      "source": {
+        "authors": [
+          "Đào Thanh Oai"
+        ],
+        "locator": "MathOverflow 509519, revision 1, Question paragraph, second sentence",
+        "path": "README.md",
+        "prior_credit": "Đào Thanh Oai asked this on MathOverflow. Gerry Myerson linked the record table and Wojowu commented on the heuristic. The indexing agrees with the Open Math Agents statement by @KIRKR101. The bounded results credited there to @apullin and proverW46 cover different finite ranges.",
+        "revision": "9feccf66ee607445fc768dc4009cb01c8ecda746",
+        "sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2"
+      },
+      "state": "ready",
+      "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7"
     }
   }
 }
