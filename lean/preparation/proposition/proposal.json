@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "maximal prime gaps",
+      "id": "primes",
+      "lean_fragment": "Nat.nth Nat.Prime (i + 1) - Nat.nth Nat.Prime i",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "record-breaking gaps",
+      "id": "record",
+      "lean_fragment": "∀ j < i, consecutivePrimeGap j < consecutivePrimeGap i",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all",
+      "id": "range",
+      "lean_fragment": "∀ i : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p > 3",
+      "id": "start",
+      "lean_fragment": "3 < Nat.nth Nat.Prime i",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "consecutive records",
+      "id": "consecutive",
+      "lean_fragment": "strictPrimeGapRecord i ∧ strictPrimeGapRecord (i + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "strictly isolated",
+      "id": "isolation",
+      "lean_fragment": "¬ (strictPrimeGapRecord i ∧ strictPrimeGapRecord (i + 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-9feccf66ee607445fc768dc4009cb01c8ecda746",
+  "reading": {
+    "en": {
+      "contribution": "The question concerns two successive strict records at adjacent prime indices. Neither the observed record table nor a bound on the size of a single gap decides the general case.",
+      "credit": "Đào Thanh Oai asked this on MathOverflow. Gerry Myerson linked the record table and Wojowu commented on the heuristic. The indexing agrees with the Open Math Agents statement by @KIRKR101. The bounded results credited there to @apullin and proverW46 cover different finite ranges.",
+      "motivation": "The first two prime gaps both set records. Can any later pair of adjacent gaps do the same?",
+      "statement": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?",
+      "title": "Can two adjacent prime gaps both set records beyond three?"
+    },
+    "zh": {
+      "contribution": "这个问题考察相邻下标能否连续两次严格刷新纪录。已有的有限纪录表和单个间隔的大小估计都没有确定一般情形。",
+      "credit": "Đào Thanh Oai 在 MathOverflow 提问。Gerry Myerson 提供了纪录表链接，Wojowu 讨论了概率直觉。下标与 @KIRKR101 在 Open Math Agents 登记的题面一致。署名 @apullin 和 proverW46 的结果分别验证了两个有限范围。",
+      "motivation": "最初两个素数间隔都刷新了纪录。此后还能出现这样的相邻间隔吗？",
+      "statement": "将素数按递增顺序记为 $p_0=2,p_1=3,\\ldots$，令 $g_i=p_{i+1}-p_i$。若对所有 $0\\le j<i$ 都有 $g_i>g_j$，就称第 $i$ 个间隔刷新纪录。是否对每个满足 $p_i>3$ 的下标 $i\\ge0$，第 $i$ 和第 $i+1$ 个间隔都不可能同时刷新纪录？",
+      "title": "从大于三的素数出发，接下来的两个素数间隔能否连续刷新纪录？"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-182947-7E58-IsolationOfRecordPrimeGapsBeyondThree",
+  "review_scope": {
+    "boundary_cases": "The first two starting primes are excluded by the cutoff. The gap starting at five ties the preceding one. All later starting primes, including primes beyond the published table, remain in scope.",
+    "correspondence": {
+      "conclusion": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?",
+      "correspondence": "Nat.nth lists primes in increasing order starting at index zero. The difference between the next prime and the current one is the gap. Strict comparison with every earlier gap excludes ties. The negated conjunction tests the current and next indices, not two adjacent entries in a list of records.",
+      "definitions": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+      "hypotheses": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+      "reviewer": "site-review-eFHyNbX2k2HsUawuzZPcwQNXLFg1KP04QBrZtL6A9vU",
+      "scope": "The first two starting primes are excluded by the cutoff. The gap starting at five ties the preceding one. All later starting primes, including primes beyond the published table, remain in scope.",
+      "source_statement": "Write $p_0=2,p_1=3,\\ldots$ for the increasing sequence of primes, and let $g_i=p_{i+1}-p_i$. Call $i$ a record if $g_i>g_j$ for every $0\\le j<i$. Is it true that for every $i\\ge0$ with $p_i>3$, the indices $i$ and $i+1$ cannot both be records?"
+    },
+    "dependencies": "Natural numbers, primality and increasing enumeration of the primes.",
+    "domains": "Indices start at zero. A tie with an earlier gap does not count. Consecutive gaps share their middle prime. The cutoff $p_i>3$ applies to the prime starting the first gap. The question is unbounded.",
+    "nonvacuity": "The gap starting at seven lies in the specified domain and sets a record.",
+    "preparer": "site-publication-9feccf66ee607445fc768dc4009cb01c8ecda746",
+    "reviewer": "site-review-eFHyNbX2k2HsUawuzZPcwQNXLFg1KP04QBrZtL6A9vU",
+    "source_sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
+    "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Đào Thanh Oai"
+    ],
+    "locator": "MathOverflow 509519, revision 1, Question paragraph, second sentence",
+    "path": "README.md",
+    "prior_credit": "Đào Thanh Oai asked this on MathOverflow. Gerry Myerson linked the record table and Wojowu commented on the heuristic. The indexing agrees with the Open Math Agents statement by @KIRKR101. The bounded results credited there to @apullin and proverW46 cover different finite ranges.",
+    "revision": "9feccf66ee607445fc768dc4009cb01c8ecda746",
+    "sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2"
+  },
+  "source_digest": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2",
+  "sources": {
+    "README.md": {
+      "sha256": "c4cbcd5d22c55a263e83a3ae94bd63d20c466e83a67dea0660b6d3eb3e820ed2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.NumberTheory.PrimeCounting\n\nnoncomputable def consecutivePrimeGap (i : ℕ) : ℕ :=\n  Nat.nth Nat.Prime (i + 1) - Nat.nth Nat.Prime i\n\ndef strictPrimeGapRecord (i : ℕ) : Prop :=\n  ∀ j < i, consecutivePrimeGap j < consecutivePrimeGap i\n\ndef wishpool_target_prop : Prop :=\n  ∀ i : ℕ, 3 < Nat.nth Nat.Prime i →\n    ¬ (strictPrimeGapRecord i ∧ strictPrimeGapRecord (i + 1))\n",
+    "state": "preparing",
+    "target_digest": "0a14d865f331dd9722ed50691d8bac4c7aa9305ea1ac6661d681489bff7147e7"
+  },
+  "target_id": "proposition"
+}
